@@ -8,3 +8,10 @@
 # Dynamodb Local and Terraform
 
 https://myuon.github.io/posts/dynanmodb-local-terraform/
+
+# Hotreload with `air`
+
+https://github.com/cosmtrek/air
+
+- `air init`
+- `air -c .air.toml`
