@@ -15,3 +15,11 @@ https://github.com/cosmtrek/air
 
 - `air init`
 - `air -c .air.toml`
+
+## Issue: `github.com/cosmtrek/air/runner: cannot compile Go 1.22 code`
+
+https://github.com/cosmtrek/air/issues/532
+
+- Solution
+  - update to Go v1.22
+
